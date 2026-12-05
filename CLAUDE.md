@@ -1,4 +1,4 @@
-# CLAUDE.md
+# Firebot RPG
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
@@ -93,7 +93,8 @@ Firebot-facing wrapper that parses `userCommand.args` and calls into the matchin
 All tunable game numbers (combat formulas, shop cost curves, creature HP thresholds, cycle timing) are
 defined as Firebot `SettingCategoryDefinition`s inline in `games/register-game.ts` and read back through
 typed getters in `systems/settings.ts` (e.g. `getHitBonusSettings`, `getDamageBonusSettings`,
-`getWorldCycleTimeSettings`) — do not hardcode values that already exist as a setting there.
+`getWorldCycleTimeSettings`) — do not hardcode values that already exist as a setting there. Suggest adding a new
+setting rather than hard-coding a value.
 
 ### Combat
 
@@ -125,6 +126,11 @@ reset, how much loot a change should award. Those leave no trace in the code the
   whether it is durable enough to warrant a file.
 - **Do not log** anything the code states plainly, anything already captured in an issue, or
   routine implementation choices (naming, file placement, obvious refactors).
+
+## Rules
+
+Replies should be terse: include the details, skip the preamble, and get to the point directly.
+Emojis are fine in chat replies, not in code or documentation.
 
 ## Verification Policy
 
